@@ -1,0 +1,1 @@
+Template for frontend routes and components
