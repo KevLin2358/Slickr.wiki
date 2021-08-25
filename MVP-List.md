@@ -14,11 +14,12 @@ Slickr is a clone of Flickr - an image and video hosting service, where users ar
 
 ### 3. Uploading Images / Videos (3 Days)
 * Logged in users are able to upload their images / videos 
-* They are able to add a description, add tags, add people, add to albums, add to groups
-* Owner settings: privacy, content filters and license
+* They are able to add a description, add tags
+* They are able to add to albums / photostream
 
 ### 4. Search (3 Days)
 * A user can use the search bar to search for relevant videos / photos / uploader.
+* Search by using the uploader / tags / including title's name
 * User are shown their followed users results first before seeing other results.
 
 ### 5. Follows and Feed (3 Days)
