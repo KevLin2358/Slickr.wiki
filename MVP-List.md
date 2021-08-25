@@ -12,24 +12,24 @@ Slickr is a clone of Flickr - an image and video hosting service, where users ar
 * Certain features can only be used when a user is logged in like commenting and liking videos/photos.
 * A user can use the search bar to look for pictures or videos even if not logged in.
 
-### 3. Search (3 Days)
+### 3. Uploading Images / Videos (3 Days)
+* Logged in users are able to upload their images / videos 
+* They are able to add a description, add tags, add people, add to albums, add to groups
+* Owner settings: privacy, content filters and license
+
+### 4. Search (3 Days)
 * A user can use the search bar to search for relevant videos / photos / uploader.
 * User are shown their followed users results first before seeing other results.
 
-### 4. Follows and Feed (3 Days)
+### 5. Follows and Feed (3 Days)
 * A logged in user can follow other users
 * Logged in user has a feed of followed users.
 * Feed contains images / videos of followed users recent activity spanning a week.
 * Logged out users do not have this feed feature.
 
-### 5. Likes & Replies (1 Day)
+### 6. Likes & Replies (1 Day)
 * Users that are logged in are able to like images / videos
 * Users that are logged in are able to comment on images / videos
 * Users that are logged in are able to view who liked / reply on their images / videos
-
-### 6. Uploading Images / Videos (3 Days)
-* Logged in users are able to upload their images / videos 
-* They are able to add a description, add tags, add people, add to albums, add to groups
-* Owner settings: privacy, content filters and license
 
 ### 7. Production README (0.5 day)
