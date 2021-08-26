@@ -16,10 +16,10 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `user_id`     | integer   | not null, indexed, foreign_key |
+| `title`       | string    | not null, indexed              |
 | `description` | text      |                                |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-
 * user_id references from table user id
 
 ## `albums`
@@ -27,18 +27,62 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `user_id`     | integer   | not null, indexed, foreign_key |
-| `name`        | string    | not null                       |
+| `title`       | string    | not null                       |
 | `description` | text      |                                |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 * user_id references from table user id
+
+## `albums_link_photo`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `album_id`   | integer   | not null, indexed, foreign_key |
+| `photo_id`   | integer   | not null, indexed, foreign_key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* photo_id references from table photo id
+* album_id references from table album id
 
 ## `likes`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
 | `user_id`    | integer   | not null, indexed, foreign_key |
-| `comment_id` | integer   | not null, indexed, foreign_key |
+| `photo_id`   | integer   | not null, indexed, foreign_key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * user_id references from table user id
+* photo_id references from table photo id
+* only one like per user for photo
+
+## `comment`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign_key |
+| `photo_id`   | integer   | not null, indexed, foreign_key |
+| `body`       | text      | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* user_id references from table user id
+* photo_id references from table photo id
+
+## `tag`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `name`       | string    | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+## `tag_link_photo`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `tag_id`     | integer   | not null, indexed, foreign_key |
+| `photo_id`   | integer   | not null, indexed, foreign_key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* tag_id references from table tag id
+* photo_id references from table photo id
