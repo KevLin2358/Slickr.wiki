@@ -54,7 +54,8 @@
 | `updated_at` | datetime  | not null                       |
 * user_id references from table user id
 * photo_id references from table photo id
-* only one like per user for photo
+* index on [:user_id, :photo_id], unique: true
+
 
 ## `comment`
 | column name  | data type | details                        |
@@ -96,4 +97,4 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 * user_id and follower_id references from table user id
-* only one follower to user
+* index on [:follower_id, :user_id], unique: true
