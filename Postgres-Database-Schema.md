@@ -86,3 +86,14 @@
 | `updated_at` | datetime  | not null                       |
 * tag_id references from table tag id
 * photo_id references from table photo id
+
+## `followers`
+| column name  | data type | details                         |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, indexed, foreign_key |
+| `follower_id` | integer   | not null, indexed, foreign_key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+* user_id and follower_id references from table user id
+* only one follower to user
