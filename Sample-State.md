@@ -32,3 +32,7 @@
 ### tags
 * POST/api/photos/:id/tags - add a tag
 * DELETE/api/photos/:id/tags/:id - delete a tag
+
+### followers
+* POST/api/users/:id/followers/:id - follow a person
+* DELETE/api/users/:id/followers/:id - unfollow a person
