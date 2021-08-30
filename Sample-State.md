@@ -19,6 +19,12 @@
         name: 'plants',
         description: 'monthly photos of my bonsai',
         userId: 1
+      },
+      3: {
+        id: 3,
+        name: 'Puerto Rico',
+        description: 'pictures from Puerto Rico',
+        userId: 1
       }
     },
     photos: {
@@ -33,6 +39,12 @@
         description: 'day 300 with my ficus microcarpa ginseng',
         albumId: 2,
         userId: 1
+      },
+      3: {
+        id: 3,
+        description: 'beach',
+        albumId: 3,
+        userId: 1
       }
     }
   },
@@ -43,7 +55,6 @@
   errors: {
     login: ['Incorrect username or password'],
     albumForm: ['Album name cannot be blank'],
-    imageForm: ['Photo name cannot be blank']
   },
   session: {
     currentUserId: 1
