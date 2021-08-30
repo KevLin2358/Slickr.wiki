@@ -37,12 +37,13 @@
     }
   },
   ui: {
-    loading: true/false,
-    modal: true/false
+    loading: true/false, // images loading on the bottom
+    modal: true/false // login / signup modal
   },
   errors: {
     login: ['Incorrect username or password'],
-    albumForm: ['Album name cannot be blank']
+    albumForm: ['Album name cannot be blank'],
+    imageForm: ['Photo name cannot be blank']
   },
   session: {
     currentUserId: 1
