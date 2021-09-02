@@ -35,7 +35,7 @@
 * indexed
   * `uploader_id`
   * `title`
-* `uploader_id` references from table `users` id
+* `uploader_id` references from table `users` `id`
 * `photos` belongs to `uploader`
 * `photos` has many `comments`
 
@@ -52,7 +52,7 @@
 * indexed
   * `user_id`
   * `title`
-* `owner_id` references from table `users` id
+* `owner_id` references from table `users` `id`
 * `albums` belongs to `owner`
 
 ## `album_photo`
@@ -67,8 +67,8 @@
 * indexed
   *  `album_id`
   *  `photo_id`
-* `photo_id` references from table `photos` id
-* `album_id` references from table `albums` id
+* `photo_id` references from table `photos` `id`
+* `album_id` references from table `albums` `id`
 
 ## `likes`
 | **column name**| **data type** | **details**                        |
@@ -83,8 +83,8 @@
   * `liker_id`
   * `photo_id`
 
-* `liker_id` references from table `users` id
-* `photo_id` references from table `photos` id
+* `liker_id` references from table `users` `id`
+* `photo_id` references from table `photos` `id`
 * index on [:liker_id, :photo_id], unique: true
 * `photo_id` has one `liker` 
 * `likes` belongs `users`
@@ -104,8 +104,8 @@
   * `commenter_id`
   * `photo_id`
 
-* `commenter_id` references from table `users` id
-* `photo_id` references from table `photos` id
+* `commenter_id` references from table `users` `id`
+* `photo_id` references from table `photos` `id`
 * `comments` belongs to `photos`
 * `comments` belongs to `users`
 
@@ -130,8 +130,8 @@
   * `tag_id`
   * `photo_id`
 
-* `tag_id` references from table `tags` id
-* `photo_id` references from table `photos` id
+* `tag_id` references from table `tags` `id`
+* `photo_id` references from table `photos` `id`
 
 ## `followers`
 | **column name** | **data type** | **details**                        |
@@ -146,6 +146,6 @@
   * `followee_id`
   * `follower_id`
 
-* `followee_id` and `follower_id` references from table `user` id
+* `followee_id` and `follower_id` references from table `users` `id`
 * index on [:follower_id, :user_id], unique: true
 * `followee_id` has one `follower_id`
