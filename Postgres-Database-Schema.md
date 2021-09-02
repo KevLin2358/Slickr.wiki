@@ -12,8 +12,8 @@
 | updated_at      | datetime  | not null                  |
 
 ## `photos`
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign_key |
 | title       | string    | not null, indexed              |
@@ -23,8 +23,8 @@
 * user_id references from table user id
 
 ## `albums`
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign_key |
 | title       | string    | not null                       |
@@ -34,8 +34,8 @@
 * user_id references from table user id
 
 ## `albums_link_photo`
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
+| column name| data type | details                        |
+|------------|-----------|--------------------------------|
 | id         | integer   | not null, primary key          |
 | album_id   | integer   | not null, indexed, foreign_key |
 | photo_id   | integer   | not null, indexed, foreign_key |
@@ -45,8 +45,8 @@
 * album_id references from table album id
 
 ## `likes`
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
+| column name| data type | details                        |
+|------------|-----------|--------------------------------|
 | id         | integer   | not null, primary key          |
 | user_id    | integer   | not null, indexed, foreign_key |
 | photo_id   | integer   | not null, indexed, foreign_key |
@@ -58,8 +58,8 @@
 
 
 ## `comment`
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
+| column name| data type | details                        |
+|------------|-----------|--------------------------------|
 | id         | integer   | not null, primary key          |
 | user_id    | integer   | not null, indexed, foreign_key |
 | photo_id   | integer   | not null, indexed, foreign_key |
@@ -70,16 +70,16 @@
 * photo_id references from table photo id
 
 ## `tag`
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
+| column name| data type | details                        |
+|------------|-----------|--------------------------------|
 | id         | integer   | not null, primary key          |
 | name       | string    | not null                       |
 | created_at | datetime  | not null                       |
 | updated_at | datetime  | not null                       |
 
 ## `tag_link_photo`
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
+| column name| data type | details                        |
+|------------|-----------|--------------------------------|
 | id         | integer   | not null, primary key          |
 | tag_id     | integer   | not null, indexed, foreign_key |
 | photo_id   | integer   | not null, indexed, foreign_key |
@@ -89,8 +89,8 @@
 * photo_id references from table photo id
 
 ## `followers`
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign_key |
 | follower_id | integer   | not null, indexed, foreign_key |
