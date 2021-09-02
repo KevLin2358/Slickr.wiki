@@ -36,9 +36,9 @@
 * `DELETE/api/photos/:id/tags` - delete a tag
 
 ### followers
-* `POST/api/users/:id/followers/:id` - follow a person
-* `DELETE/api/users/:id/followers/:id` - unfollow a person
+* `POST/api/users/:id/follower` - follow a person
+* `DELETE/api/users/:id/follower` - unfollow a person
 
 ### likes
-* `POST/api/photos/:id/liker/:id` - like a photo
-* `DELETE/api/photos/:id/liker/:id` - unlike a photo
+* `POST/api/photos/:id/liker` - like a photo
+* `DELETE/api/photos/:id/liker` - unlike a photo
