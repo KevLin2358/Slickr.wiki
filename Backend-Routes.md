@@ -40,5 +40,5 @@
 * `DELETE/api/users/:id/followers/:id` - unfollow a person
 
 ### likes
-* `POST/api/photos/:id/likers/:id` - like a photo
-* `DELETE/api/photos/:id/likers/:id` - unlike a photo
+* `POST/api/photos/:id/liker/:id` - like a photo
+* `DELETE/api/photos/:id/liker/:id` - unlike a photo
