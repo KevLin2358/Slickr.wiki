@@ -4,47 +4,61 @@
     users: {
       1: {
         username: 'Bob',
-        email: 'bob@gmail.com'
+        email: 'bob@gmail.com',
+        first_name: 'Bob',
+        last_name: 'Builder'
+      },
+      2: {
+        username: 'Ted',
+        email: 'ted@gmail.com',
+        first_name: 'Ted',
+        last_name: 'West'
       }
     },
     albums: {
       1: {
         id: 1,
-        name: 'figurines',
+        title: 'figurines',
         description: 'completed figurines',
-        userId: 1
+        owner_id: 1
       },
       2: {
         id: 2,
-        name: 'plants',
+        title: 'plants',
         description: 'monthly photos of my bonsai',
-        userId: 1
+        owner_id: 1
       },
       3: {
         id: 3,
-        name: 'Puerto Rico',
+        title: 'Puerto Rico',
         description: 'pictures from Puerto Rico',
-        userId: 1
+        owner_id: 1
       }
     },
     photos: {
       1: {
         id: 1,
-        description: 'Gundam Build ---',
-        albumId: 1,
-        userId: 1
+        title: 'Gundam Build ---',
+        description: '',
+        album_id: 1,
+        tag_id: 1,
+        uploader_id: 1
       },
       2: {
         id: 2,
+        title: 'Ficus microcarpa ginseng growing',
         description: 'day 300 with my ficus microcarpa ginseng',
-        albumId: 2,
-        userId: 1
+        album_id: 2,
+        tag_id: 2,
+        uploader_id: 1
       },
       3: {
         id: 3,
+        title: 'Day 5 in Puerto Rico',
         description: 'beach',
-        albumId: 3,
-        userId: 1
+        album_id: 3,
+        tag_id: 3,
+        uploader_id: 1
       }
     }
   },
@@ -58,6 +72,25 @@
   },
   session: {
     currentUserId: 1
+  },
+  likes: {
+      liker_id: 2,
+      photo_id: 1
+  },
+  tags: {
+    1:{
+      name: "figurine"
+    }
+    2:{
+      name: "plant"
+    }
+    3:{
+      name: "beach"
+    }
+  },
+  followers{
+    followee_id: 1,
+    follower_id: 2
   }
 }
 ```
