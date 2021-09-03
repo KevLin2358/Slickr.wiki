@@ -80,17 +80,17 @@
   tags: {
     1:{
       name: "figurine"
-    }
+    },
     2:{
       name: "plant"
-    }
+    },
     3:{
       name: "beach"
     }
   },
-  followers{
-    followee_id: 1,
-    follower_id: 2
-  }
+  followers: { // (?)
+    1:{ // follower_id: 1
+      follower_id: 2
+    }
 }
 ```
