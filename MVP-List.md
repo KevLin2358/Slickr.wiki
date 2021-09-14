@@ -39,4 +39,4 @@ Slickr is a clone of Flickr - an image and video hosting service, where users ar
 
 # Bonus
 ### Videos
-* Uploading images
+* Uploading videos
